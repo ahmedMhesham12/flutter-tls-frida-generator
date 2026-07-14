@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Private target inputs and mobile packages
+*.so
+*.dll
+*.dylib
+*.apk
+*.aab
+*.ipa
+
+# Generated engagement artifacts
+*.generated.js
+*.report.json
+private-analysis.json
+signatures.json
+*.signatures.json
+reports/
+output/
+
+# Open-source staging reports
+FORK_REPORT.md
+SANITIZATION_REPORT.md
+
+.DS_Store
